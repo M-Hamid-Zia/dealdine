@@ -142,7 +142,7 @@ export default function HeroSection() {
   return (
     <section
       ref={heroRef}
-      className="relative min-h-screen flex items-center overflow-hidden pt-28 pb-16"
+      className="relative min-h-screen flex items-center overflow-hidden pt-24 pb-16"
     >
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-brand-50/60 via-white to-neutral-50" />
@@ -181,13 +181,13 @@ export default function HeroSection() {
         style={{ opacity: 0 }}
       />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12 w-full">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-10 w-full">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
           {/* === LEFT: Content === */}
           <div className="text-center lg:text-left order-2 lg:order-1">
             {/* Badge */}
             <motion.div
-              className="inline-flex items-center gap-2 bg-white/80 backdrop-blur border border-brand/15 rounded-full pl-1.5 pr-4 py-1.5 mb-6 shadow-sm"
+              className="inline-flex items-center gap-2 bg-white/80 backdrop-blur border border-brand/15 rounded-full pl-1.5 pr-4 py-1.5 mb-10 shadow-sm"
               initial="hidden"
               animate="visible"
               variants={fadeUp}
@@ -255,7 +255,7 @@ export default function HeroSection() {
 
             {/* Location search bar */}
             <motion.form
-              className="mt-7 flex items-center gap-2 bg-white rounded-2xl shadow-lg border border-neutral-100 p-2 max-w-xl mx-auto lg:mx-0"
+              className="mt-7 flex items-center gap-2 bg-white rounded-full shadow-lg border border-neutral-100 p-2 max-w-xl mx-auto lg:mx-0"
               initial="hidden"
               animate="visible"
               variants={fadeUp}
@@ -279,7 +279,7 @@ export default function HeroSection() {
               </div>
               <Button
                 type="submit"
-                className="bg-brand hover:bg-brand-dark text-white rounded-xl font-semibold px-5 h-11 text-sm group transition-all whitespace-nowrap"
+                className="bg-brand hover:bg-brand-dark text-white rounded-full font-semibold px-5 h-11 text-sm group transition-all whitespace-nowrap"
               >
                 <Search className="w-4 h-4 lg:hidden" />
                 <span className="hidden lg:inline">Find Deals</span>
@@ -468,25 +468,6 @@ export default function HeroSection() {
           </motion.div>
         </div>
       </div>
-
-      {/* Scroll indicator */}
-      <motion.div
-        className="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 hidden md:flex flex-col items-center gap-2"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2 }}
-      >
-        <span className="text-xs text-neutral-400 font-medium tracking-wider uppercase">
-          Scroll
-        </span>
-        <div className="w-5 h-9 rounded-full border-2 border-neutral-300 flex items-start justify-center p-1.5">
-          <motion.div
-            className="w-1 h-2 rounded-full bg-neutral-400"
-            animate={{ y: [0, 10, 0], opacity: [1, 0.3, 1] }}
-            transition={{ repeat: Infinity, duration: 1.5 }}
-          />
-        </div>
-      </motion.div>
     </section>
   );
 }
