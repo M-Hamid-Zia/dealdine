@@ -160,7 +160,7 @@ Dealdine uses the **Base44 SDK** for authentication, supporting:
 
 ## 💻 Live Preview
 
-Here is the Link of Live Preview:
+Here is the Link of Live Preview: https://deal-dine.vercel.app/
 
 ## 📄 License
 
