@@ -78,10 +78,10 @@ src/
 │   │   └── ... (17 sections total)
 │   └── ui/                 # Reusable UI primitives (Radix-based)
 │       ├── button.jsx
-│       ├── dialog.jsx
+│       ├── input-otp.jsx
 │       ├── input.jsx
-│       ├── card.jsx
-│       └── ... (40+ components)
+│       ├── label.jsx
+│       └── ... (7+ components)
 ├── hooks/                  # Custom React hooks
 ├── lib/                    # Core library code
 │   ├── AuthContext.jsx      # Authentication context & provider
@@ -122,16 +122,6 @@ npm run dev
 ```
 
 The app will start at `http://localhost:5173/`.
-
-### Environment Variables
-
-Create a `.env` file in the root directory:
-
-```env
-VITE_BASE44_APP_ID=your_base44_app_id
-VITE_BASE44_FUNCTIONS_VERSION=your_version
-VITE_BASE44_APP_BASE_URL=your_base_url
-```
 
 ## 📜 Available Scripts
 
